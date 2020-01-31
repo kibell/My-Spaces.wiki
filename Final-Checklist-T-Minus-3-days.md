@@ -11,6 +11,6 @@
 
 # Kitrick Bell 
 ## Problems/Suggested Solutions
-
+* **01/31/20** - Duplicates for Areas and storage are replicating when trying to post to the browser.
 # Dipti 
 ## Problems/Suggested Solutions
